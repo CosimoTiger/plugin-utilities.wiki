@@ -1,1 +1,0 @@
-Welcome to the `plugin-utilities` wiki, where you'll find examples of using all of the modules and recommended coding patterns. Use the sidebar for navigating the wiki pages.
